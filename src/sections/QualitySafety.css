@@ -1,0 +1,133 @@
+.quality-section {
+  padding: 8rem 0;
+  background-color: #ffffff;
+  position: relative;
+}
+
+.quality-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+.quality-header-left {
+  margin-bottom: 4rem;
+}
+
+.quality-header-left .section-subtitle {
+  color: var(--primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.875rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.quality-header-left .section-title {
+  color: var(--secondary);
+  font-size: 3rem;
+  line-height: 1.1;
+}
+
+.quality-intro {
+  margin-top: 1.5rem;
+  font-size: 1.125rem;
+  color: var(--text-light);
+  line-height: 1.7;
+}
+
+.quality-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.quality-list-item {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.quality-icon-box {
+  flex-shrink: 0;
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  background: rgba(220, 38, 38, 0.08); /* Subtle primary color background */
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.4s ease;
+}
+
+.quality-list-item:hover .quality-icon-box {
+  transform: scale(1.1);
+}
+
+.quality-item-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--secondary);
+  letter-spacing: -0.5px;
+}
+
+.quality-item-desc {
+  font-size: 0.95rem;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+/* Image styling */
+.quality-image-wrapper {
+  position: relative;
+  height: 700px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.quality-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s ease;
+}
+
+.quality-image-wrapper:hover .quality-image {
+  transform: scale(1.05);
+}
+
+.quality-image-accent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  pointer-events: none;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .quality-container {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+  .quality-image-wrapper {
+    height: 500px;
+    order: -1; /* Move image to top on mobile */
+  }
+}
+
+@media (max-width: 768px) {
+  .quality-header-left .section-title {
+    font-size: 2.25rem;
+  }
+  .quality-image-wrapper {
+    height: 400px;
+  }
+}
